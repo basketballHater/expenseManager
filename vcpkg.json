@@ -1,0 +1,14 @@
+{
+    "name": "my-app",
+    "version-string": "1.0.0",
+    "dependencies": [
+        "nlohmann-json",
+        {
+            "name": "imgui",
+            "features": [
+                "win32-binding",
+                "dx11-binding"
+            ]
+        }
+    ]
+}
