@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/poopPerson/expenseManager/build/CMakeFiles/MyApp.dir
+C:/Users/Admin/Desktop/poopPerson/expenseManager/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Desktop/poopPerson/expenseManager/build/CMakeFiles/ZERO_CHECK.dir

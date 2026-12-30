@@ -1,0 +1,47 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4c4ea2d0fd21599e43c8dd7479e329cd7c221f256af94f4cc8a3ecdc107df9e4
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-12-15
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5d2af599e1c4755627202c3e142c409427d5521efd2ae77701f55b4506a392c9
+Status: install ok installed
+
+Package: imgui
+Version: 1.93.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e5e7b56b13dc8d9a1b0a8e7c82e78bd741a85578f2af1232eb495470e1abc7a9
+Description: Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependencies.
+Status: install ok installed
+
+Package: imgui
+Feature: dx11-binding
+Architecture: x64-windows
+Multi-Arch: same
+Description: Make available DirectX11 binding
+Status: install ok installed
+
+Package: imgui
+Feature: win32-binding
+Architecture: x64-windows
+Multi-Arch: same
+Description: Make available Win32 binding
+Status: install ok installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 2
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0b5753fc3df087ff1eff801279499c4ab0c95e31d79df7ea6267155f1975b789
+Description: JSON for Modern C++
+Status: install ok installed
+
